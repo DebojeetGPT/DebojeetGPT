@@ -1,33 +1,106 @@
-<h1 align="center">Hi 👋, I'm Debojeet Sarkar</h1>
-<h3 align="center">A passionate FullStack Web from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=debojeetgpt&label=Profile%20views&color=0e75b6&style=flat" alt="debojeetgpt" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=debojeetgpt" alt="debojeetgpt" /></a> </p>
+# Hey, I'm Debojeet 👋
 
-- 🔭 I’m currently working on [Bumper](https://github.com/DebojeetGPT/bumper)
+### Developer • Creator • Lifelong Learner
 
-- 🌱 I’m currently learning **System Design**
+Building ideas into reality, one commit at a time.
 
-- 💬 Ask me about **Frontend**
+[![GitHub](https://img.shields.io/badge/GitHub-debojeetgpt-181717?style=for-the-badge&logo=github)](https://github.com/debojeetgpt)
+[![Profile Views](https://komarev.com/ghpvc/?username=debojeetgpt&style=for-the-badge&color=blueviolet)](https://github.com/debojeetgpt)
 
-- 📫 How to reach me **debojeetsarkar@outlook.com**
+</div>
 
-- ⚡ Fun fact **i am a social media influencer**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/debojeet sarkar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="debojeet sarkar" height="30" width="40" /></a>
-<a href="https://instagram.com/debojeet.unplugged" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="debojeet.unplugged" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/debojeetgpt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="debojeetgpt" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/debojeetgpt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="debojeetgpt" height="30" width="40" /></a>
-</p>
+## 👨‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- 🚀 Passionate about technology and software development.
+- 💡 Love experimenting with ideas and building projects.
+- 🌱 Constantly learning and exploring new technologies.
+- 🎯 Focused on becoming a better developer every day.
+- ⚡ Code, create, learn and repeat.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=debojeetgpt&show_icons=true&locale=en&layout=compact" alt="debojeetgpt" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=debojeetgpt&show_icons=true&locale=en" alt="debojeetgpt" /></p>
+## 🛠️ Tech Stack
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=debojeetgpt&" alt="debojeetgpt" /></p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,supabase,git,github,vscode&perline=6" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=debojeetgpt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=debojeetgpt&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=debojeetgpt&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=debojeetgpt&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## ⭐ Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/debojeetgpt?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=debojeetgpt&repo=YOUR_REPO_1&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/debojeetgpt?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=debojeetgpt&repo=YOUR_REPO_2&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/debojeetgpt">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### "Code. Create. Learn. Repeat."
+
+Thanks for visiting! ⭐
+
+</div>
